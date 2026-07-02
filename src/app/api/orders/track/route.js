@@ -2,7 +2,6 @@ import { NextResponse } from "next/server";
 import connectDB from "@/lib/db";
 import Order from "@/models/Order";
 import { requireAuth } from "@/lib/authGuard";
-import { trackShipment } from "@/lib/delhivery";
 
 export async function GET(request) {
   const { user, error } = await requireAuth(request);
